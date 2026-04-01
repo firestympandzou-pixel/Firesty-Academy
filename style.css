@@ -1,0 +1,33 @@
+.BG{
+    background-color: white
+}
+.card{
+    transition: 0.3s;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+.footer{
+    background-color:rgb(48, 47, 47);
+}
+.image{
+    height: 40%;
+    width: 40%;
+    margin-block-start:auto ;
+}
+.navbar{
+    border-radius: 15px;
+    border: 2px solid white;
+    height: 25%;
+    
+}
+.navbar:hover{
+    border: 2px solid rgb(175, 116, 6);
+}
+.HERO{
+    height: 50%;
+    background-image: url(firesty-removebg-preview.png)cover;
+    background-repeat:no-repeat ;
+    background-position: center;
+    background-size: 300px;background-color: #000;
+}
